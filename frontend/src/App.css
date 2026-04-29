@@ -1,0 +1,74 @@
+/* ============================================================
+   Global — fixed-width layout, NOT responsive
+   ============================================================ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+/* Hard-coded pixel widths — no media queries, breaks on mobile */
+.app-container {
+  width: 1100px;
+  margin: 0 auto;
+  background: #fff;
+  min-height: 100vh;
+}
+
+.app-header {
+  background-color: #003366;
+  color: white;
+  padding: 20px 30px;
+  border-bottom: 4px solid #ff6600;
+}
+
+.app-header h1 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.app-header p {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.app-body {
+  display: flex;
+  padding: 24px 30px;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* Form panel — fixed width */
+.form-panel {
+  width: 300px;
+  flex-shrink: 0;
+}
+
+/* Dashboard panel — fixed remaining space */
+.dashboard-panel {
+  width: 730px;
+  flex-shrink: 0;
+}
+
+.loading-panel {
+  padding: 20px;
+  color: #666;
+  font-style: italic;
+}
+
+.error-panel {
+  background: #ffe0e0;
+  border: 1px solid #cc0000;
+  color: #cc0000;
+  padding: 12px 16px;
+  border-radius: 4px;
+  width: 730px;
+}

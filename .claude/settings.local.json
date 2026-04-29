@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p D:/ws/claude-projects/risk-based-premium-calculator/backend/Controllers D:/ws/claude-projects/risk-based-premium-calculator/backend/Models D:/ws/claude-projects/risk-based-premium-calculator/backend/Services)",
+      "Bash(mkdir -p D:/ws/claude-projects/risk-based-premium-calculator/frontend/public D:/ws/claude-projects/risk-based-premium-calculator/frontend/src/components)",
+      "Bash(dotnet build *)"
+    ]
+  }
+}
